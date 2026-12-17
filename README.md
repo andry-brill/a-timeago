@@ -11,7 +11,7 @@ synchronized, live-updating widgets.
 
 The core implementation was initially based on the `javascript-time-ago` library.
 
-> You might also like my other packages: [any_sparklines](https://pub.dev/packages/any_sparklines), [any_borders](https://pub.dev/packages/any_borders)
+> You might also like my other packages: [any_borders](https://pub.dev/packages/any_borders), [any_compact_format](https://pub.dev/packages/any_compact_format), [any_sparklines](https://pub.dev/packages/any_sparklines), and [any_treemap](https://pub.dev/packages/any_treemap).
 
 ## Showcases
 
